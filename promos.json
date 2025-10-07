@@ -1,0 +1,18 @@
+[
+  {
+    "id": "p1",
+    "title": "Whey Protein 900g - Chocolate",
+    "description": "Proteína isolada e concentrada, sabor chocolate.",
+    "old_price": "R$ 119,90",
+    "new_price": "R$ 59,90",
+    "link": "https://exemplo.com/produto1"
+  },
+  {
+    "id": "p2",
+    "title": "Creatina Monohidratada 300g",
+    "description": "Qualidade premium, sem sabor.",
+    "old_price": "R$ 89,90",
+    "new_price": "R$ 34,90",
+    "link": "https://exemplo.com/produto2"
+  }
+]
